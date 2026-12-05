@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "macbook-main",
-  "updatedAt": "2026-12-04T00:37:38.835Z",
+  "updatedAt": "2026-12-05T00:37:39.557Z",
   "daily": [
     {
       "agent": "all",
@@ -5884,34 +5884,15 @@
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 34735776,
-      "cacheReadTokens": 394035784,
-      "inputTokens": 13945300,
+      "cacheCreationTokens": 1920453,
+      "cacheReadTokens": 212298085,
+      "inputTokens": 7748420,
       "metadata": {
         "agents": [
-          "claude",
           "codex"
         ]
       },
       "modelBreakdowns": [
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 31984303,
-          "cacheReadTokens": 164172825,
-          "cost": 209.03968399999982,
-          "inputTokens": 93406,
-          "modelName": "claude-opus-5-5",
-          "outputTokens": 795499
-        },
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 1920453,
-          "cacheReadTokens": 161204965,
-          "cost": 58.272307999999995,
-          "inputTokens": 9765241,
-          "modelName": "gpt-6.1-sol",
-          "outputTokens": 748453
-        },
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 23776768,
@@ -5921,21 +5902,20 @@
           "outputTokens": 161464
         },
         {
+          "cacheCreationTokens": 1920453,
+          "cacheReadTokens": 161204965,
+          "cost": 35.693407,
+          "inputTokens": 3734524,
+          "modelName": "gpt-6.1-sol",
+          "outputTokens": 730273
+        },
+        {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 27212288,
           "cost": 30.894929,
           "inputTokens": 2608301,
           "modelName": "gpt-5.5",
           "outputTokens": 141576
-        },
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 831020,
-          "cacheReadTokens": 17564874,
-          "cost": 5.339391400000001,
-          "inputTokens": 72757,
-          "modelName": "claude-sonnet-5-5",
-          "outputTokens": 135984
         },
         {
           "cacheCreationTokens": 0,
@@ -5947,87 +5927,27 @@
         }
       ],
       "modelsUsed": [
-        "claude-opus-5-5",
-        "claude-sonnet-5-5",
         "gpt-5.4-mini",
         "gpt-5.5",
         "gpt-6-astra",
         "gpt-6.1-sol"
       ],
-      "outputTokens": 2001721,
+      "outputTokens": 1052058,
       "period": "2026-10-27",
-      "totalCost": 345.4859131999998,
-      "totalTokens": 444718581
+      "totalCost": 108.52793679999999,
+      "totalTokens": 223019016
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 16511755,
-      "cacheReadTokens": 90568552,
-      "inputTokens": 57787,
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 6249728,
+      "inputTokens": 247985,
       "metadata": {
         "agents": [
-          "claude"
-        ]
-      },
-      "modelBreakdowns": [
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 16065161,
-          "cacheReadTokens": 78267783,
-          "cost": 99.37028160000001,
-          "inputTokens": 20130,
-          "modelName": "claude-opus-5-5",
-          "outputTokens": 165520
-        },
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 446594,
-          "cacheReadTokens": 12300769,
-          "cost": 3.6281459000000003,
-          "inputTokens": 37657,
-          "modelName": "claude-sonnet-5-5",
-          "outputTokens": 120627
-        }
-      ],
-      "modelsUsed": [
-        "claude-opus-5-5",
-        "claude-sonnet-5-5"
-      ],
-      "outputTokens": 286147,
-      "period": "2026-10-29",
-      "totalCost": 102.99842750000002,
-      "totalTokens": 107424241
-    },
-    {
-      "agent": "all",
-      "cacheCreationTokens": 60378926,
-      "cacheReadTokens": 312096480,
-      "inputTokens": 889991,
-      "metadata": {
-        "agents": [
-          "claude",
           "codex"
         ]
       },
       "modelBreakdowns": [
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 58839975,
-          "cacheReadTokens": 293036030,
-          "cost": 380.68016899999975,
-          "inputTokens": 312867,
-          "modelName": "claude-opus-5-5",
-          "outputTokens": 1331081
-        },
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 1490632,
-          "cacheReadTokens": 12644280,
-          "cost": 6.742473999999997,
-          "inputTokens": 309383,
-          "modelName": "claude-sonnet-5-5",
-          "outputTokens": 113270
-        },
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 6249728,
@@ -6035,58 +5955,27 @@
           "inputTokens": 247985,
           "modelName": "gpt-6.1-sol",
           "outputTokens": 17221
-        },
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 48319,
-          "cacheReadTokens": 166442,
-          "cost": 0.009965895,
-          "inputTokens": 19756,
-          "modelName": "claude-haiku-5-5",
-          "outputTokens": 572
         }
       ],
       "modelsUsed": [
-        "claude-haiku-5-5",
-        "claude-opus-5-5",
-        "claude-sonnet-5-5",
         "gpt-6.1-sol"
       ],
-      "outputTokens": 1462144,
+      "outputTokens": 17221,
       "period": "2026-10-30",
-      "totalCost": 388.7257616949995,
-      "totalTokens": 374827541
+      "totalCost": 1.2931527999999999,
+      "totalTokens": 6514934
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 38475849,
-      "cacheReadTokens": 238954434,
-      "inputTokens": 392841,
+      "cacheCreationTokens": 107240,
+      "cacheReadTokens": 521642,
+      "inputTokens": 18,
       "metadata": {
         "agents": [
-          "claude",
           "codex"
         ]
       },
       "modelBreakdowns": [
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 37663055,
-          "cacheReadTokens": 230795187,
-          "cost": 261.0359324000002,
-          "inputTokens": 317505,
-          "modelName": "claude-opus-5-5",
-          "outputTokens": 1264580
-        },
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 705554,
-          "cacheReadTokens": 7637605,
-          "cost": 3.932191500000001,
-          "inputTokens": 75318,
-          "modelName": "claude-sonnet-5-5",
-          "outputTokens": 125391
-        },
         {
           "cacheCreationTokens": 107240,
           "cacheReadTokens": 521642,
@@ -6097,45 +5986,24 @@
         }
       ],
       "modelsUsed": [
-        "claude-opus-5-5",
-        "claude-sonnet-5-5",
         "gpt-6-astra"
       ],
-      "outputTokens": 1392361,
+      "outputTokens": 2390,
       "period": "2026-10-31",
-      "totalCost": 266.9499459000002,
-      "totalTokens": 279215485
+      "totalCost": 1.9818219999999998,
+      "totalTokens": 631290
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 20356730,
-      "cacheReadTokens": 112023776,
-      "inputTokens": 244412,
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 1608576,
+      "inputTokens": 115986,
       "metadata": {
         "agents": [
-          "claude",
           "codex"
         ]
       },
       "modelBreakdowns": [
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 19944415,
-          "cacheReadTokens": 101400292,
-          "cost": 127.67072940000007,
-          "inputTokens": 102054,
-          "modelName": "claude-opus-5-5",
-          "outputTokens": 363019
-        },
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 412315,
-          "cacheReadTokens": 9014908,
-          "cost": 2.2948723,
-          "inputTokens": 26372,
-          "modelName": "claude-sonnet-5-5",
-          "outputTokens": 30985
-        },
         {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 1608576,
@@ -6146,36 +6014,24 @@
         }
       ],
       "modelsUsed": [
-        "claude-opus-5-5",
-        "claude-sonnet-5-5",
         "gpt-6-luna"
       ],
-      "outputTokens": 398214,
+      "outputTokens": 4210,
       "period": "2026-11-01",
-      "totalCost": 129.99539105999997,
-      "totalTokens": 133023132
+      "totalCost": 0.029789359999999997,
+      "totalTokens": 1728772
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 4639443,
-      "cacheReadTokens": 71049671,
-      "inputTokens": 2695136,
+      "cacheCreationTokens": 431558,
+      "cacheReadTokens": 52058140,
+      "inputTokens": 2663715,
       "metadata": {
         "agents": [
-          "claude",
           "codex"
         ]
       },
       "modelBreakdowns": [
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 3544806,
-          "cacheReadTokens": 18330769,
-          "cost": 21.955607800000003,
-          "inputTokens": 30926,
-          "modelName": "claude-opus-5-5",
-          "outputTokens": 22086
-        },
         {
           "cacheCreationTokens": 431558,
           "cacheReadTokens": 51106460,
@@ -6183,15 +6039,6 @@
           "inputTokens": 2399141,
           "modelName": "gpt-6.1-sol",
           "outputTokens": 174361
-        },
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 663079,
-          "cacheReadTokens": 660762,
-          "cost": 1.7521837000000002,
-          "inputTokens": 495,
-          "modelName": "claude-sonnet-5-5",
-          "outputTokens": 2742
         },
         {
           "cacheCreationTokens": 0,
@@ -6203,46 +6050,25 @@
         }
       ],
       "modelsUsed": [
-        "claude-opus-5-5",
-        "claude-sonnet-5-5",
         "gpt-6-luna",
         "gpt-6.1-sol"
       ],
-      "outputTokens": 203853,
+      "outputTokens": 179025,
       "period": "2026-11-02",
-      "totalCost": 36.4775307,
-      "totalTokens": 78588103
+      "totalCost": 12.769739199999998,
+      "totalTokens": 55332438
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 49715413,
-      "cacheReadTokens": 1084664543,
-      "inputTokens": 1874155,
+      "cacheCreationTokens": 5698938,
+      "cacheReadTokens": 239738000,
+      "inputTokens": 1849212,
       "metadata": {
         "agents": [
-          "claude",
           "codex"
         ]
       },
       "modelBreakdowns": [
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 31506109,
-          "cacheReadTokens": 683040468,
-          "cost": 333.15202660000006,
-          "inputTokens": 23237,
-          "modelName": "claude-opus-5-5",
-          "outputTokens": 1946022
-        },
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 10472513,
-          "cacheReadTokens": 105673106,
-          "cost": 127.80414425000006,
-          "inputTokens": 732,
-          "modelName": "claude-opus-4-8",
-          "outputTokens": 380429
-        },
         {
           "cacheCreationTokens": 4497446,
           "cacheReadTokens": 212869531,
@@ -6250,15 +6076,6 @@
           "inputTokens": 1798410,
           "modelName": "gpt-6.1-sol",
           "outputTokens": 628467
-        },
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 2037853,
-          "cacheReadTokens": 56212969,
-          "cost": 13.51238740000001,
-          "inputTokens": 974,
-          "modelName": "claude-sonnet-5-5",
-          "outputTokens": 279451
         },
         {
           "cacheCreationTokens": 1201492,
@@ -6270,22 +6087,19 @@
         }
       ],
       "modelsUsed": [
-        "claude-opus-4-8",
-        "claude-opus-5-5",
-        "claude-sonnet-5-5",
         "gpt-6-luna",
         "gpt-6.1-sol"
       ],
-      "outputTokens": 3300305,
+      "outputTokens": 694403,
       "period": "2026-11-03",
-      "totalCost": 517.33753574,
-      "totalTokens": 1139554416
+      "totalCost": 42.86897749,
+      "totalTokens": 247980553
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 18007536,
-      "cacheReadTokens": 371267910,
-      "inputTokens": 1613950,
+      "cacheCreationTokens": 10642550,
+      "cacheReadTokens": 262605199,
+      "inputTokens": 1500454,
       "metadata": {
         "agents": [
           "claude",
@@ -6294,13 +6108,13 @@
       },
       "modelBreakdowns": [
         {
-          "cacheCreation1hTokens": 63177,
-          "cacheCreationTokens": 11331927,
-          "cacheReadTokens": 154459678,
-          "cost": 101.67736560000004,
-          "inputTokens": 183356,
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 5478083,
+          "cacheReadTokens": 53269659,
+          "cost": 46.041170799999996,
+          "inputTokens": 129771,
           "modelName": "claude-opus-5-5",
-          "outputTokens": 660142
+          "outputTokens": 373887
         },
         {
           "cacheCreationTokens": 4744260,
@@ -6311,15 +6125,6 @@
           "outputTokens": 582973
         },
         {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 1359171,
-          "cacheReadTokens": 7472692,
-          "cost": 12.843794750000002,
-          "inputTokens": 26,
-          "modelName": "claude-opus-4-8",
-          "outputTokens": 24500
-        },
-        {
           "cacheCreationTokens": 292678,
           "cacheReadTokens": 9823022,
           "cost": 2.9297034,
@@ -6328,45 +6133,24 @@
           "outputTokens": 22325
         },
         {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 108249,
-          "cacheReadTokens": 0,
-          "cost": 0.3599865,
-          "inputTokens": 44397,
-          "modelName": "claude-sonnet-5-5",
-          "outputTokens": 57
-        },
-        {
           "cacheCreationTokens": 127529,
           "cacheReadTokens": 1536102,
           "cost": 0.034881644999999996,
           "inputTokens": 8265,
           "modelName": "gpt-6-luna",
           "outputTokens": 5506
-        },
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 43722,
-          "cacheReadTokens": 0,
-          "cost": 0.0070205499999999995,
-          "inputTokens": 15488,
-          "modelName": "claude-haiku-5-5",
-          "outputTokens": 13
         }
       ],
       "modelsUsed": [
-        "claude-haiku-5-5",
-        "claude-opus-4-8",
         "claude-opus-5-5",
-        "claude-sonnet-5-5",
         "gpt-6-luna",
         "gpt-6-sol",
         "gpt-6.1-sol"
       ],
-      "outputTokens": 1295516,
+      "outputTokens": 984691,
       "period": "2026-11-04",
-      "totalCost": 158.05545604500006,
-      "totalTokens": 392184912
+      "totalCost": 89.20845944499999,
+      "totalTokens": 275732894
     },
     {
       "agent": "all",
@@ -8123,9 +7907,86 @@
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 42346801,
-      "cacheReadTokens": 293702920,
-      "inputTokens": 446645,
+      "cacheCreationTokens": 219286045,
+      "cacheReadTokens": 1219964468,
+      "inputTokens": 6094365,
+      "metadata": {
+        "agents": [
+          "claude",
+          "codex"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreation1hTokens": 2258,
+          "cacheCreationTokens": 163224821,
+          "cacheReadTokens": 773671096,
+          "cost": 1060.7334862000027,
+          "inputTokens": 2255537,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 4042312
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 56057336,
+          "cacheReadTokens": 319213299,
+          "cost": 191.14344989999987,
+          "inputTokens": 671860,
+          "modelName": "claude-sonnet-5-5",
+          "outputTokens": 1773506
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 54339584,
+          "cost": 38.7630096,
+          "inputTokens": 993167,
+          "modelName": "gpt-6.2-astra",
+          "outputTokens": 227046
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 72033920,
+          "cost": 13.96046,
+          "inputTokens": 2079439,
+          "modelName": "gpt-6.2-sol",
+          "outputTokens": 259819
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 705920,
+          "cost": 0.321692,
+          "inputTokens": 94360,
+          "modelName": "gpt-6.1-sol",
+          "outputTokens": 6238
+        },
+        {
+          "cacheCreation1hTokens": 3888,
+          "cacheCreationTokens": 3888,
+          "cacheReadTokens": 649,
+          "cost": 0.0627138,
+          "inputTokens": 2,
+          "modelName": "claude-fable-5-2",
+          "outputTokens": 9
+        }
+      ],
+      "modelsUsed": [
+        "claude-fable-5-2",
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "gpt-6.1-sol",
+        "gpt-6.2-astra",
+        "gpt-6.2-sol"
+      ],
+      "outputTokens": 6308930,
+      "period": "2026-12-04",
+      "totalCost": 1304.9848114999998,
+      "totalTokens": 1451653808
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 48001803,
+      "cacheReadTokens": 172962126,
+      "inputTokens": 1119508,
       "metadata": {
         "agents": [
           "claude",
@@ -8135,49 +7996,49 @@
       "modelBreakdowns": [
         {
           "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 21854569,
-          "cacheReadTokens": 187823778,
-          "cost": 157.56727260000014,
-          "inputTokens": 307898,
+          "cacheCreationTokens": 46313064,
+          "cacheReadTokens": 152676328,
+          "cost": 283.82425759999956,
+          "inputTokens": 726728,
           "modelName": "claude-opus-5-5",
-          "outputTokens": 474904
+          "outputTokens": 940838
         },
         {
           "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 20492232,
-          "cacheReadTokens": 105242726,
-          "cost": 66.21653060000001,
-          "inputTokens": 110654,
+          "cacheCreationTokens": 1688739,
+          "cacheReadTokens": 7206886,
+          "cost": 5.983652100000002,
+          "inputTokens": 107993,
           "modelName": "claude-sonnet-5-5",
-          "outputTokens": 424037
+          "outputTokens": 82513
         },
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 636416,
-          "cost": 0.5796304,
-          "inputTokens": 28093,
-          "modelName": "gpt-6.2-astra",
-          "outputTokens": 2508
+          "cacheReadTokens": 13078912,
+          "cost": 2.3479352000000002,
+          "inputTokens": 284787,
+          "modelName": "gpt-6.2-sol",
+          "outputTokens": 47047
         }
       ],
       "modelsUsed": [
         "claude-opus-5-5",
         "claude-sonnet-5-5",
-        "gpt-6.2-astra"
+        "gpt-6.2-sol"
       ],
-      "outputTokens": 901449,
-      "period": "2026-12-04",
-      "totalCost": 224.36343359999992,
-      "totalTokens": 337397815
+      "outputTokens": 1070398,
+      "period": "2026-12-05",
+      "totalCost": 292.1558448999997,
+      "totalTokens": 223153835
     }
   ],
   "totals": {
-    "cacheCreationTokens": 1479555984,
-    "cacheReadTokens": 17745397886,
-    "inputTokens": 411979915,
-    "outputTokens": 74065313,
-    "totalCost": 14728.981708395,
-    "totalTokens": 19713755997,
+    "cacheCreationTokens": 1480476342,
+    "cacheReadTokens": 16945039780,
+    "inputTokens": 411159361,
+    "outputTokens": 73136929,
+    "totalCost": 14412.41284645,
+    "totalTokens": 18912569311,
     "unpricedModels": [
       "big-pickle",
       "claude-sonnet-latest",
@@ -8189,11 +8050,11 @@
   "tools": [
     [
       "Claude Code",
-      10586.88426825
+      10215.501939905
     ],
     [
       "Codex",
-      4141.609248945
+      4196.422715345001
     ],
     [
       "Gemini",
