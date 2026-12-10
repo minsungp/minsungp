@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "macbook-main",
-  "updatedAt": "2026-12-09T00:37:39.828Z",
+  "updatedAt": "2026-12-10T00:37:39.563Z",
   "daily": [
     {
       "agent": "all",
@@ -3697,7 +3697,23 @@
           "cost": 38.704730000000005,
           "inputTokens": 2617606,
           "modelName": "gpt-5.6-sol",
-          "outputTokens": 189250
+          "outputTokens": 189250,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 21582336,
+              "inputTokens": 1778030,
+              "outputTokens": 87921,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 18296064,
+              "inputTokens": 839576,
+              "outputTokens": 101329,
+              "tier": "unknown"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -3735,7 +3751,23 @@
           "cost": 28.749541,
           "inputTokens": 1828741,
           "modelName": "gpt-5.6-sol",
-          "outputTokens": 151930
+          "outputTokens": 151930,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 17703680,
+              "inputTokens": 1181843,
+              "outputTokens": 63509,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 12392192,
+              "inputTokens": 646898,
+              "outputTokens": 88421,
+              "tier": "unknown"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -3751,7 +3783,23 @@
           "cost": 0.81202835,
           "inputTokens": 123589,
           "modelName": "gpt-5.3-codex-spark",
-          "outputTokens": 22651
+          "outputTokens": 22651,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 904960,
+              "inputTokens": 56070,
+              "outputTokens": 11823,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 687232,
+              "inputTokens": 67519,
+              "outputTokens": 10828,
+              "tier": "unknown"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -3782,7 +3830,23 @@
           "cost": 8.109953,
           "inputTokens": 537437,
           "modelName": "gpt-5.6-sol",
-          "outputTokens": 25704
+          "outputTokens": 25704,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 3007744,
+              "inputTokens": 79885,
+              "outputTokens": 11313,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 6295552,
+              "inputTokens": 457552,
+              "outputTokens": 14391,
+              "tier": "unknown"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -3820,7 +3884,23 @@
           "cost": 2.3140590000000003,
           "inputTokens": 254375,
           "modelName": "gpt-5.5",
-          "outputTokens": 10044
+          "outputTokens": 10044,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 1129088,
+              "inputTokens": 105611,
+              "outputTokens": 5240,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 352640,
+              "inputTokens": 148764,
+              "outputTokens": 4804,
+              "tier": "unknown"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -3828,7 +3908,16 @@
           "cost": 0.1294476,
           "inputTokens": 54109,
           "modelName": "gpt-5.6-terra",
-          "outputTokens": 1031
+          "outputTokens": 1031,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 44288,
+              "inputTokens": 54109,
+              "outputTokens": 1031,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -3836,7 +3925,16 @@
           "cost": 0.008456799999999999,
           "inputTokens": 29978,
           "modelName": "gpt-5.6-luna",
-          "outputTokens": 835
+          "outputTokens": 835,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 72960,
+              "inputTokens": 29978,
+              "outputTokens": 835,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -3866,7 +3964,16 @@
           "cost": 0.7696988,
           "inputTokens": 135461,
           "modelName": "gpt-5.6-terra",
-          "outputTokens": 12385
+          "outputTokens": 12385,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 1750784,
+              "inputTokens": 135461,
+              "outputTokens": 12385,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -3911,7 +4018,16 @@
           "cost": 0.23732520000000001,
           "inputTokens": 74585,
           "modelName": "gpt-5.6-terra",
-          "outputTokens": 1582
+          "outputTokens": 1582,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 345856,
+              "inputTokens": 74585,
+              "outputTokens": 1582,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -3977,7 +4093,16 @@
           "cost": 2.353036,
           "inputTokens": 131028,
           "modelName": "gpt-5.6-sol",
-          "outputTokens": 20876
+          "outputTokens": 20876,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 2143232,
+              "inputTokens": 131028,
+              "outputTokens": 20876,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -4090,7 +4215,23 @@
           "cost": 8.835376,
           "inputTokens": 548914,
           "modelName": "gpt-5.6-sol",
-          "outputTokens": 56213
+          "outputTokens": 56213,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 2653184,
+              "inputTokens": 99894,
+              "outputTokens": 17242,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 6155648,
+              "inputTokens": 449020,
+              "outputTokens": 38971,
+              "tier": "unknown"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 190558,
@@ -4154,7 +4295,16 @@
           "cost": 0.3272788,
           "inputTokens": 119171,
           "modelName": "gpt-5.6-terra",
-          "outputTokens": 1261
+          "outputTokens": 1261,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 369024,
+              "inputTokens": 119171,
+              "outputTokens": 1261,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -4304,7 +4454,23 @@
           "cost": 0.23363399999999998,
           "inputTokens": 56029,
           "modelName": "gpt-5.6-terra",
-          "outputTokens": 2782
+          "outputTokens": 2782,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 243328,
+              "inputTokens": 14854,
+              "outputTokens": 1318,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 197632,
+              "inputTokens": 41175,
+              "outputTokens": 1464,
+              "tier": "unknown"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -4502,7 +4668,23 @@
           "cost": 4.582426,
           "inputTokens": 206642,
           "modelName": "gpt-5.6-sol",
-          "outputTokens": 23568
+          "outputTokens": 23568,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 5593728,
+              "inputTokens": 189618,
+              "outputTokens": 22382,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 90624,
+              "inputTokens": 17024,
+              "outputTokens": 1186,
+              "tier": "unknown"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 116175,
@@ -4587,7 +4769,23 @@
           "cost": 39.93678,
           "inputTokens": 1427280,
           "modelName": "gpt-5.6-sol",
-          "outputTokens": 206882
+          "outputTokens": 206882,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 42844160,
+              "inputTokens": 1167884,
+              "outputTokens": 164042,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 10343680,
+              "inputTokens": 259396,
+              "outputTokens": 42840,
+              "tier": "unknown"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -4595,7 +4793,16 @@
           "cost": 9.616345,
           "inputTokens": 920813,
           "modelName": "gpt-5.5",
-          "outputTokens": 45572
+          "outputTokens": 45572,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 7290240,
+              "inputTokens": 920813,
+              "outputTokens": 45572,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 56336,
@@ -4634,7 +4841,23 @@
           "cost": 9.043547,
           "inputTokens": 570271,
           "modelName": "gpt-5.6-sol",
-          "outputTokens": 37312
+          "outputTokens": 37312,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 8890752,
+              "inputTokens": 414449,
+              "outputTokens": 30377,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 1254912,
+              "inputTokens": 155822,
+              "outputTokens": 6935,
+              "tier": "unknown"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 168501,
@@ -4700,7 +4923,16 @@
           "cost": 2.015962,
           "inputTokens": 144700,
           "modelName": "gpt-5.6-sol",
-          "outputTokens": 9209
+          "outputTokens": 9209,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 2032384,
+              "inputTokens": 144700,
+              "outputTokens": 9209,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 56312,
@@ -5707,7 +5939,16 @@
           "cost": 4.3562856,
           "inputTokens": 814708,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 67846
+          "outputTokens": 67846,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 20484096,
+              "inputTokens": 814708,
+              "outputTokens": 67846,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 145525,
@@ -5746,7 +5987,23 @@
           "cost": 1.9522028,
           "inputTokens": 585707,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 17412
+          "outputTokens": 17412,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 5841920,
+              "inputTokens": 523730,
+              "outputTokens": 15545,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 224768,
+              "inputTokens": 61977,
+              "outputTokens": 1867,
+              "tier": "unknown"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 173348,
@@ -5785,7 +6042,16 @@
           "cost": 1.72184014,
           "inputTokens": 2949573,
           "modelName": "gpt-6-luna",
-          "outputTokens": 657918
+          "outputTokens": 657918,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 109792384,
+              "inputTokens": 2949573,
+              "outputTokens": 657918,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 146723,
@@ -5824,7 +6090,16 @@
           "cost": 2.3725072,
           "inputTokens": 303092,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 53824
+          "outputTokens": 53824,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 12280832,
+              "inputTokens": 303092,
+              "outputTokens": 53824,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -5832,7 +6107,16 @@
           "cost": 1.15633098,
           "inputTokens": 1510598,
           "modelName": "gpt-6-luna",
-          "outputTokens": 363999
+          "outputTokens": 363999,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 82327168,
+              "inputTokens": 1510598,
+              "outputTokens": 363999,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 87831,
@@ -5871,7 +6155,16 @@
           "cost": 0.10444112,
           "inputTokens": 373581,
           "modelName": "gpt-6-luna",
-          "outputTokens": 21119
+          "outputTokens": 21119,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 5652352,
+              "inputTokens": 373581,
+              "outputTokens": 21119,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -5899,7 +6192,16 @@
           "cost": 41.518378,
           "inputTokens": 966841,
           "modelName": "gpt-6-astra",
-          "outputTokens": 161464
+          "outputTokens": 161464,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 23776768,
+              "inputTokens": 966841,
+              "outputTokens": 161464,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 1920453,
@@ -5907,7 +6209,16 @@
           "cost": 35.693407,
           "inputTokens": 3734524,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 730273
+          "outputTokens": 730273,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 1920453,
+              "cacheReadTokens": 161204965,
+              "inputTokens": 3734524,
+              "outputTokens": 730273,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -5915,7 +6226,16 @@
           "cost": 30.894929,
           "inputTokens": 2608301,
           "modelName": "gpt-5.5",
-          "outputTokens": 141576
+          "outputTokens": 141576,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 27212288,
+              "inputTokens": 2608301,
+              "outputTokens": 141576,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -5923,7 +6243,16 @@
           "cost": 0.42122280000000006,
           "inputTokens": 438754,
           "modelName": "gpt-5.4-mini",
-          "outputTokens": 18745
+          "outputTokens": 18745,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 104064,
+              "inputTokens": 438754,
+              "outputTokens": 18745,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -5934,7 +6263,7 @@
       ],
       "outputTokens": 1052058,
       "period": "2026-10-27",
-      "totalCost": 108.52793679999999,
+      "totalCost": 108.5279368,
       "totalTokens": 223019016
     },
     {
@@ -5954,7 +6283,16 @@
           "cost": 1.2931527999999999,
           "inputTokens": 247985,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 17221
+          "outputTokens": 17221,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 6249728,
+              "inputTokens": 247985,
+              "outputTokens": 17221,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -5982,7 +6320,16 @@
           "cost": 1.9818219999999998,
           "inputTokens": 18,
           "modelName": "gpt-6-astra",
-          "outputTokens": 2390
+          "outputTokens": 2390,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 107240,
+              "cacheReadTokens": 521642,
+              "inputTokens": 18,
+              "outputTokens": 2390,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -6010,7 +6357,16 @@
           "cost": 0.029789359999999997,
           "inputTokens": 115986,
           "modelName": "gpt-6-luna",
-          "outputTokens": 4210
+          "outputTokens": 4210,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 1608576,
+              "inputTokens": 115986,
+              "outputTokens": 4210,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -6038,7 +6394,16 @@
           "cost": 12.731432999999999,
           "inputTokens": 2399141,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 174361
+          "outputTokens": 174361,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 431558,
+              "cacheReadTokens": 51106460,
+              "inputTokens": 2399141,
+              "outputTokens": 174361,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -6046,7 +6411,16 @@
           "cost": 0.0383062,
           "inputTokens": 264574,
           "modelName": "gpt-6-luna",
-          "outputTokens": 4664
+          "outputTokens": 4664,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 951680,
+              "inputTokens": 264574,
+              "outputTokens": 4664,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -6075,7 +6449,16 @@
           "cost": 42.412058099999996,
           "inputTokens": 1798410,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 628467
+          "outputTokens": 628467,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 4497446,
+              "cacheReadTokens": 212869531,
+              "inputTokens": 1798410,
+              "outputTokens": 628467,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 1201492,
@@ -6083,7 +6466,16 @@
           "cost": 0.45691939,
           "inputTokens": 50802,
           "modelName": "gpt-6-luna",
-          "outputTokens": 65936
+          "outputTokens": 65936,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 1201492,
+              "cacheReadTokens": 26868469,
+              "inputTokens": 50802,
+              "outputTokens": 65936,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -6122,7 +6514,16 @@
           "cost": 40.2027036,
           "inputTokens": 1357341,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 582973
+          "outputTokens": 582973,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 4744260,
+              "cacheReadTokens": 197976416,
+              "inputTokens": 1357341,
+              "outputTokens": 582973,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 292678,
@@ -6130,7 +6531,16 @@
           "cost": 2.9297034,
           "inputTokens": 5077,
           "modelName": "gpt-6-sol",
-          "outputTokens": 22325
+          "outputTokens": 22325,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 292678,
+              "cacheReadTokens": 9823022,
+              "inputTokens": 5077,
+              "outputTokens": 22325,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 127529,
@@ -6138,7 +6548,16 @@
           "cost": 0.034881644999999996,
           "inputTokens": 8265,
           "modelName": "gpt-6-luna",
-          "outputTokens": 5506
+          "outputTokens": 5506,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 127529,
+              "cacheReadTokens": 1536102,
+              "inputTokens": 8265,
+              "outputTokens": 5506,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -6179,7 +6598,16 @@
           "cost": 6.854623999999999,
           "inputTokens": 238195,
           "modelName": "gpt-6-astra",
-          "outputTokens": 17305
+          "outputTokens": 17305,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 3607424,
+              "inputTokens": 238195,
+              "outputTokens": 17305,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -6196,7 +6624,16 @@
           "cost": 5.743949199999999,
           "inputTokens": 1029410,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 98767
+          "outputTokens": 98767,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 26974592,
+              "inputTokens": 1029410,
+              "outputTokens": 98767,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -6246,7 +6683,16 @@
           "cost": 1.0217776,
           "inputTokens": 335062,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 9102
+          "outputTokens": 9102,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 2606336,
+              "inputTokens": 335062,
+              "outputTokens": 9102,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -6254,7 +6700,16 @@
           "cost": 0.04695386,
           "inputTokens": 338423,
           "modelName": "gpt-6-luna",
-          "outputTokens": 3178
+          "outputTokens": 3178,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 1152256,
+              "inputTokens": 338423,
+              "outputTokens": 3178,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -6304,7 +6759,16 @@
           "cost": 0.8068172,
           "inputTokens": 337995,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 5212
+          "outputTokens": 5212,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 787072,
+              "inputTokens": 337995,
+              "outputTokens": 5212,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -6344,7 +6808,16 @@
           "cost": 10.1874284,
           "inputTokens": 1964688,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 89635
+          "outputTokens": 89635,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 53617024,
+              "inputTokens": 1964688,
+              "outputTokens": 89635,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -6368,9 +6841,9 @@
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 54226532,
-      "cacheReadTokens": 430497571,
-      "inputTokens": 2413265,
+      "cacheCreationTokens": 53895264,
+      "cacheReadTokens": 423940714,
+      "inputTokens": 2413127,
       "metadata": {
         "agents": [
           "claude",
@@ -6393,16 +6866,25 @@
           "cost": 36.126403999999994,
           "inputTokens": 934371,
           "modelName": "gpt-6-astra",
-          "outputTokens": 67755
+          "outputTokens": 67755,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 23394944,
+              "inputTokens": 934371,
+              "outputTokens": 67755,
+              "tier": "standard"
+            }
+          ]
         },
         {
-          "cacheCreation1hTokens": 331268,
-          "cacheCreationTokens": 2513166,
-          "cacheReadTokens": 24999936,
-          "cost": 11.287174600000007,
-          "inputTokens": 95947,
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 2181898,
+          "cacheReadTokens": 18443079,
+          "cost": 9.047300899999998,
+          "inputTokens": 95809,
           "modelName": "claude-sonnet-5-5",
-          "outputTokens": 181547
+          "outputTokens": 155663
         },
         {
           "cacheCreationTokens": 0,
@@ -6410,7 +6892,16 @@
           "cost": 3.7098807999999996,
           "inputTokens": 1144366,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 30088
+          "outputTokens": 30088,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 11202688,
+              "inputTokens": 1144366,
+              "outputTokens": 30088,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -6419,10 +6910,10 @@
         "gpt-6-astra",
         "gpt-6.1-sol"
       ],
-      "outputTokens": 1723398,
+      "outputTokens": 1697514,
       "period": "2026-11-09",
-      "totalCost": 447.0559509999999,
-      "totalTokens": 488860766
+      "totalCost": 444.8160772999999,
+      "totalTokens": 481946619
     },
     {
       "agent": "all",
@@ -6462,7 +6953,16 @@
           "cost": 29.342224,
           "inputTokens": 2642757,
           "modelName": "gpt-6-astra",
-          "outputTokens": 15687
+          "outputTokens": 15687,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 2130304,
+              "inputTokens": 2642757,
+              "outputTokens": 15687,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -6479,7 +6979,16 @@
           "cost": 0.46179119999999996,
           "inputTokens": 201687,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 2323
+          "outputTokens": 2323,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 351872,
+              "inputTokens": 201687,
+              "outputTokens": 2323,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -6561,7 +7070,16 @@
           "cost": 3.8346995999999995,
           "inputTokens": 883970,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 55499
+          "outputTokens": 55499,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 15117696,
+              "inputTokens": 883970,
+              "outputTokens": 55499,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -6737,7 +7255,16 @@
           "cost": 10.4276084,
           "inputTokens": 2302977,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 166808
+          "outputTokens": 166808,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 41535744,
+              "inputTokens": 2302977,
+              "outputTokens": 166808,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 5099,
@@ -6754,7 +7281,16 @@
           "cost": 3.1858592,
           "inputTokens": 793459,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 22801
+          "outputTokens": 22801,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 13709312,
+              "inputTokens": 793459,
+              "outputTokens": 22801,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -6762,7 +7298,16 @@
           "cost": 0.331224,
           "inputTokens": 41358,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 9
+          "outputTokens": 9,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 0,
+              "inputTokens": 41358,
+              "outputTokens": 9,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -6770,7 +7315,16 @@
           "cost": 0.04634318,
           "inputTokens": 192165,
           "modelName": "gpt-6-luna",
-          "outputTokens": 4830
+          "outputTokens": 4830,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 2471168,
+              "inputTokens": 192165,
+              "outputTokens": 4830,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -6844,7 +7398,16 @@
           "cost": 4.80343,
           "inputTokens": 655329,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 68266
+          "outputTokens": 68266,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 28101120,
+              "inputTokens": 655329,
+              "outputTokens": 68266,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -6872,7 +7435,16 @@
           "cost": 0.6618064,
           "inputTokens": 182190,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 11166
+          "outputTokens": 11166,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 1857664,
+              "inputTokens": 182190,
+              "outputTokens": 11166,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -6928,7 +7500,16 @@
           "cost": 9.9125296,
           "inputTokens": 2378052,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 149304
+          "outputTokens": 149304,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 36633856,
+              "inputTokens": 2378052,
+              "outputTokens": 149304,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -6945,7 +7526,16 @@
           "cost": 0.39387,
           "inputTokens": 39362,
           "modelName": "gpt-6-astra",
-          "outputTokens": 5
+          "outputTokens": 5,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 0,
+              "inputTokens": 39362,
+              "outputTokens": 5,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -7007,7 +7597,16 @@
           "cost": 16.8778012,
           "inputTokens": 2157847,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 220148
+          "outputTokens": 220148,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 103606272,
+              "inputTokens": 2157847,
+              "outputTokens": 220148,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 2182172,
@@ -7024,7 +7623,16 @@
           "cost": 9.9579136,
           "inputTokens": 294046,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 24234
+          "outputTokens": 24234,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 16590464,
+              "inputTokens": 294046,
+              "outputTokens": 24234,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7032,7 +7640,16 @@
           "cost": 3.5607608,
           "inputTokens": 938512,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 26254
+          "outputTokens": 26254,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 14211968,
+              "inputTokens": 938512,
+              "outputTokens": 26254,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7040,7 +7657,16 @@
           "cost": 0.29530004000000004,
           "inputTokens": 287965,
           "modelName": "gpt-6-luna",
-          "outputTokens": 20321
+          "outputTokens": 20321,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 25634304,
+              "inputTokens": 287965,
+              "outputTokens": 20321,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7095,7 +7721,16 @@
           "cost": 32.6310656,
           "inputTokens": 1555182,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 86426
+          "outputTokens": 86426,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 41831424,
+              "inputTokens": 1555182,
+              "outputTokens": 86426,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 2265806,
@@ -7112,7 +7747,16 @@
           "cost": 11.9369596,
           "inputTokens": 1430839,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 248076
+          "outputTokens": 248076,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 65945216,
+              "inputTokens": 1430839,
+              "outputTokens": 248076,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7120,7 +7764,16 @@
           "cost": 8.2946552,
           "inputTokens": 1796459,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 99967
+          "outputTokens": 99967,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 37020672,
+              "inputTokens": 1796459,
+              "outputTokens": 99967,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7171,7 +7824,16 @@
           "cost": 17.3788524,
           "inputTokens": 2660101,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 527154
+          "outputTokens": 527154,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 67871104,
+              "inputTokens": 2660101,
+              "outputTokens": 527154,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -7188,7 +7850,16 @@
           "cost": 1.4351024,
           "inputTokens": 99049,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 6926
+          "outputTokens": 6926,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 914176,
+              "inputTokens": 99049,
+              "outputTokens": 6926,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7196,7 +7867,16 @@
           "cost": 0.3711688,
           "inputTokens": 149843,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 1387
+          "outputTokens": 1387,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 576128,
+              "inputTokens": 149843,
+              "outputTokens": 1387,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -7266,7 +7946,16 @@
           "cost": 16.275466799999997,
           "inputTokens": 2687863,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 415432
+          "outputTokens": 415432,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 67454208,
+              "inputTokens": 2687863,
+              "outputTokens": 415432,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7274,7 +7963,16 @@
           "cost": 1.52964,
           "inputTokens": 134219,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 3954
+          "outputTokens": 3954,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 744320,
+              "inputTokens": 134219,
+              "outputTokens": 3954,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7282,7 +7980,16 @@
           "cost": 0.07503959999999998,
           "inputTokens": 34320,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 23
+          "outputTokens": 23,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 61696,
+              "inputTokens": 34320,
+              "outputTokens": 23,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 84016,
@@ -7362,7 +8069,16 @@
           "cost": 16.6278052,
           "inputTokens": 1756659,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 282682
+          "outputTokens": 282682,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 102876672,
+              "inputTokens": 1756659,
+              "outputTokens": 282682,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7370,7 +8086,16 @@
           "cost": 11.1525824,
           "inputTokens": 1037686,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 43934
+          "outputTokens": 43934,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 2734336,
+              "inputTokens": 1037686,
+              "outputTokens": 43934,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7378,7 +8103,16 @@
           "cost": 1.558306,
           "inputTokens": 169876,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 12633
+          "outputTokens": 12633,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 10922240,
+              "inputTokens": 169876,
+              "outputTokens": 12633,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 163234,
@@ -7433,7 +8167,23 @@
           "cost": 41.223504,
           "inputTokens": 1890372,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 163598
+          "outputTokens": 163598,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 48891520,
+              "inputTokens": 1862040,
+              "outputTokens": 163593,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 0,
+              "inputTokens": 28332,
+              "outputTokens": 5,
+              "tier": "unknown"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7441,7 +8191,16 @@
           "cost": 25.841455999999997,
           "inputTokens": 4217530,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 390342
+          "outputTokens": 390342,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 135029760,
+              "inputTokens": 4217530,
+              "outputTokens": 390342,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -7475,7 +8234,16 @@
           "cost": 0.4125616,
           "inputTokens": 157368,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 2164
+          "outputTokens": 2164,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 761856,
+              "inputTokens": 157368,
+              "outputTokens": 2164,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -7492,7 +8260,16 @@
           "cost": 0.007285119999999999,
           "inputTokens": 41408,
           "modelName": "gpt-6-luna",
-          "outputTokens": 1824
+          "outputTokens": 1824,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 223232,
+              "inputTokens": 41408,
+              "outputTokens": 1824,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -7547,7 +8324,16 @@
           "cost": 118.02109999999999,
           "inputTokens": 4718523,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 558298
+          "outputTokens": 558298,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 2015132,
+              "cacheReadTokens": 94474190,
+              "inputTokens": 4718523,
+              "outputTokens": 558298,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7555,7 +8341,16 @@
           "cost": 56.132107999999995,
           "inputTokens": 8289383,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 909619
+          "outputTokens": 909619,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 304571520,
+              "inputTokens": 8289383,
+              "outputTokens": 909619,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -7572,7 +8367,16 @@
           "cost": 8.067806000000001,
           "inputTokens": 1504452,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 93935
+          "outputTokens": 93935,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 41195520,
+              "inputTokens": 1504452,
+              "outputTokens": 93935,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7580,7 +8384,16 @@
           "cost": 0.45065000000000005,
           "inputTokens": 87112,
           "modelName": "gpt-5.6-sol",
-          "outputTokens": 87
+          "outputTokens": 87,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 24960,
+              "inputTokens": 87112,
+              "outputTokens": 87,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 171517,
@@ -7634,7 +8447,16 @@
           "cost": 280.9075312,
           "inputTokens": 7822934,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 1240545
+          "outputTokens": 1240545,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 421755648,
+              "inputTokens": 7822934,
+              "outputTokens": 1240545,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -7651,7 +8473,16 @@
           "cost": 38.0989596,
           "inputTokens": 5413376,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 578303
+          "outputTokens": 578303,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 214891776,
+              "inputTokens": 5413376,
+              "outputTokens": 578303,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7659,7 +8490,16 @@
           "cost": 13.689341,
           "inputTokens": 2079281,
           "modelName": "gpt-5.6-sol",
-          "outputTokens": 35228
+          "outputTokens": 35228,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 4472192,
+              "inputTokens": 2079281,
+              "outputTokens": 35228,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7667,7 +8507,16 @@
           "cost": 4.9171936,
           "inputTokens": 1578646,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 44186
+          "outputTokens": 44186,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 13180416,
+              "inputTokens": 1578646,
+              "outputTokens": 44186,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -7684,7 +8533,16 @@
           "cost": 0.13300764,
           "inputTokens": 1156681,
           "modelName": "gpt-6-luna",
-          "outputTokens": 4809
+          "outputTokens": 4809,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 1493504,
+              "inputTokens": 1156681,
+              "outputTokens": 4809,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -7729,7 +8587,16 @@
           "cost": 101.1305612,
           "inputTokens": 13642324,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 1687479
+          "outputTokens": 1687479,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 569711232,
+              "inputTokens": 13642324,
+              "outputTokens": 1687479,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -7746,7 +8613,16 @@
           "cost": 32.1236352,
           "inputTokens": 1430928,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 129256
+          "outputTokens": 129256,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 38764928,
+              "inputTokens": 1430928,
+              "outputTokens": 129256,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7754,7 +8630,16 @@
           "cost": 9.028372399999999,
           "inputTokens": 2374808,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 101971
+          "outputTokens": 101971,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 32590464,
+              "inputTokens": 2374808,
+              "outputTokens": 101971,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7762,7 +8647,16 @@
           "cost": 0.0031913,
           "inputTokens": 31868,
           "modelName": "gpt-6-luna",
-          "outputTokens": 9
+          "outputTokens": 9,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 0,
+              "inputTokens": 31868,
+              "outputTokens": 9,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -7805,7 +8699,16 @@
           "cost": 43.0343504,
           "inputTokens": 1704693,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 141132
+          "outputTokens": 141132,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 59378816,
+              "inputTokens": 1704693,
+              "outputTokens": 141132,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -7822,7 +8725,16 @@
           "cost": 3.523042,
           "inputTokens": 1006567,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 41954
+          "outputTokens": 41954,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 10903680,
+              "inputTokens": 1006567,
+              "outputTokens": 41954,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7830,7 +8742,16 @@
           "cost": 1.6753216000000002,
           "inputTokens": 386553,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 24331
+          "outputTokens": 24331,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 6589056,
+              "inputTokens": 386553,
+              "outputTokens": 24331,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -7881,7 +8802,16 @@
           "cost": 38.7630096,
           "inputTokens": 993167,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 227046
+          "outputTokens": 227046,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 54339584,
+              "inputTokens": 993167,
+              "outputTokens": 227046,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7889,7 +8819,16 @@
           "cost": 13.96046,
           "inputTokens": 2079439,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 259819
+          "outputTokens": 259819,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 72033920,
+              "inputTokens": 2079439,
+              "outputTokens": 259819,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -7897,7 +8836,16 @@
           "cost": 0.321692,
           "inputTokens": 94360,
           "modelName": "gpt-6.1-sol",
-          "outputTokens": 6238
+          "outputTokens": 6238,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 705920,
+              "inputTokens": 94360,
+              "outputTokens": 6238,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 3888,
@@ -7949,7 +8897,16 @@
           "cost": 7.8319908,
           "inputTokens": 870937,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 125580
+          "outputTokens": 125580,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 48343168,
+              "inputTokens": 870937,
+              "outputTokens": 125580,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -7998,7 +8955,16 @@
           "cost": 50.0257344,
           "inputTokens": 3164229,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 160739
+          "outputTokens": 160739,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 45705856,
+              "inputTokens": 3164229,
+              "outputTokens": 160739,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -8015,7 +8981,16 @@
           "cost": 6.3163236000000005,
           "inputTokens": 1228772,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 120813
+          "outputTokens": 120813,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 26506496,
+              "inputTokens": 1228772,
+              "outputTokens": 120813,
+              "tier": "standard"
+            }
+          ]
         }
       ],
       "modelsUsed": [
@@ -8056,7 +9031,16 @@
           "cost": 201.45632479999998,
           "inputTokens": 3451395,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 913900
+          "outputTokens": 913900,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 343222912,
+              "inputTokens": 3451395,
+              "outputTokens": 913900,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -8064,7 +9048,16 @@
           "cost": 75.7589596,
           "inputTokens": 6085358,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 1435641
+          "outputTokens": 1435641,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 492318336,
+              "inputTokens": 6085358,
+              "outputTokens": 1435641,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -8114,7 +9107,16 @@
           "cost": 40.23316,
           "inputTokens": 1285631,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 156658
+          "outputTokens": 156658,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 59204480,
+              "inputTokens": 1285631,
+              "outputTokens": 156658,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -8122,7 +9124,16 @@
           "cost": 34.8472864,
           "inputTokens": 5988862,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 546242
+          "outputTokens": 546242,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 174071424,
+              "inputTokens": 5988862,
+              "outputTokens": 546242,
+              "tier": "standard"
+            }
+          ]
         },
         {
           "cacheCreation1hTokens": 0,
@@ -8147,9 +9158,9 @@
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 20861109,
-      "cacheReadTokens": 122520176,
-      "inputTokens": 3068248,
+      "cacheCreationTokens": 50346235,
+      "cacheReadTokens": 398499389,
+      "inputTokens": 8654092,
       "metadata": {
         "agents": [
           "claude",
@@ -8159,46 +9170,64 @@
       "modelBreakdowns": [
         {
           "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 13077666,
-          "cacheReadTokens": 39449171,
-          "cost": 79.4771202,
-          "inputTokens": 360849,
+          "cacheCreationTokens": 41270133,
+          "cacheReadTokens": 187873568,
+          "cost": 264.55555859999976,
+          "inputTokens": 1086645,
           "modelName": "claude-opus-5-5",
-          "outputTokens": 237778
-        },
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 3089735,
-          "cacheReadTokens": 8090950,
-          "cost": 36.95282000000001,
-          "inputTokens": 131315,
-          "modelName": "claude-fable-5-2",
-          "outputTokens": 84669
-        },
-        {
-          "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 4693708,
-          "cacheReadTokens": 30626135,
-          "cost": 16.828977500000004,
-          "inputTokens": 163332,
-          "modelName": "claude-sonnet-5-5",
-          "outputTokens": 170543
+          "outputTokens": 814180
         },
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 10639360,
-          "cost": 13.205528,
-          "inputTokens": 731798,
+          "cacheReadTokens": 83187456,
+          "cost": 71.6141264,
+          "inputTokens": 3004083,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 77385
+          "outputTokens": 357662,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 83187456,
+              "inputTokens": 3004083,
+              "outputTokens": 357662,
+              "tier": "standard"
+            }
+          ]
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 4069813,
+          "cacheReadTokens": 9251157,
+          "cost": 48.2129934,
+          "inputTokens": 132119,
+          "modelName": "claude-fable-5-2",
+          "outputTokens": 115192
         },
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 33714560,
-          "cost": 8.069154,
-          "inputTokens": 1680954,
+          "cacheReadTokens": 86022400,
+          "cost": 20.272858,
+          "inputTokens": 4231494,
           "modelName": "gpt-6.2-sol",
-          "outputTokens": 133579
+          "outputTokens": 320763,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 86022400,
+              "inputTokens": 4231494,
+              "outputTokens": 320763,
+              "tier": "standard"
+            }
+          ]
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 5006289,
+          "cacheReadTokens": 32164808,
+          "cost": 17.935745300000008,
+          "inputTokens": 199751,
+          "modelName": "claude-sonnet-5-5",
+          "outputTokens": 180404
         }
       ],
       "modelsUsed": [
@@ -8208,19 +9237,48 @@
         "gpt-6.2-astra",
         "gpt-6.2-sol"
       ],
-      "outputTokens": 703954,
+      "outputTokens": 1788201,
       "period": "2026-12-09",
-      "totalCost": 154.53359969999997,
-      "totalTokens": 147153487
+      "totalCost": 422.5912816999996,
+      "totalTokens": 459287917
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 636174,
+      "cacheReadTokens": 4961771,
+      "inputTokens": 402,
+      "metadata": {
+        "agents": [
+          "claude"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 636174,
+          "cacheReadTokens": 4961771,
+          "cost": 4.491952199999999,
+          "inputTokens": 402,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 15856
+        }
+      ],
+      "modelsUsed": [
+        "claude-opus-5-5"
+      ],
+      "outputTokens": 15856,
+      "period": "2026-12-10",
+      "totalCost": 4.491952199999999,
+      "totalTokens": 5614203
     }
   ],
   "totals": {
-    "cacheCreationTokens": 1760003429,
-    "cacheReadTokens": 19466971186,
-    "inputTokens": 439009793,
-    "outputTokens": 83832788,
-    "totalCost": 16582.60251664,
-    "totalTokens": 21752574095,
+    "cacheCreationTokens": 1789793461,
+    "cacheReadTokens": 19741355313,
+    "inputTokens": 444595901,
+    "outputTokens": 84907007,
+    "totalCost": 16852.91227714,
+    "totalTokens": 22063408581,
     "unpricedModels": [
       "big-pickle",
       "claude-sonnet-latest",
@@ -8232,15 +9290,15 @@
   "tools": [
     [
       "Claude Code",
-      11950.267184494998
+      12149.992541795
     ],
     [
       "Codex",
-      4631.847140945001
+      4702.431544145
     ],
     [
       "Gemini",
-      0.48819119999999994
+      0.48819120000000005
     ]
   ]
 }
