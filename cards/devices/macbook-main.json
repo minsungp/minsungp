@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "macbook-main",
-  "updatedAt": "2026-12-10T00:37:39.563Z",
+  "updatedAt": "2026-12-11T00:37:43.651Z",
   "daily": [
     {
       "agent": "all",
@@ -9244,9 +9244,85 @@
     },
     {
       "agent": "all",
-      "cacheCreationTokens": 636174,
-      "cacheReadTokens": 4961771,
-      "inputTokens": 402,
+      "cacheCreationTokens": 22485320,
+      "cacheReadTokens": 198770919,
+      "inputTokens": 3251624,
+      "metadata": {
+        "agents": [
+          "claude",
+          "codex"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 14850217,
+          "cacheReadTokens": 83310253,
+          "cost": 100.33999160000006,
+          "inputTokens": 334694,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 404404
+        },
+        {
+          "cacheCreation1hTokens": 0,
+          "cacheCreationTokens": 7635103,
+          "cacheReadTokens": 59487034,
+          "cost": 27.898386900000006,
+          "inputTokens": 221763,
+          "modelName": "claude-sonnet-5-5",
+          "outputTokens": 241840
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 14623744,
+          "cost": 17.5713536,
+          "inputTokens": 1146232,
+          "modelName": "gpt-6.2-astra",
+          "outputTokens": 63800,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 14623744,
+              "inputTokens": 1146232,
+              "outputTokens": 63800,
+              "tier": "standard"
+            }
+          ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 41349888,
+          "cost": 8.292698799999998,
+          "inputTokens": 1548935,
+          "modelName": "gpt-6.2-sol",
+          "outputTokens": 105984,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 41349888,
+              "inputTokens": 1548935,
+              "outputTokens": 105984,
+              "tier": "standard"
+            }
+          ]
+        }
+      ],
+      "modelsUsed": [
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "gpt-6.2-astra",
+        "gpt-6.2-sol"
+      ],
+      "outputTokens": 816028,
+      "period": "2026-12-10",
+      "totalCost": 154.10243090000003,
+      "totalTokens": 225323891
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 692275,
+      "cacheReadTokens": 2962076,
+      "inputTokens": 216,
       "metadata": {
         "agents": [
           "claude"
@@ -9255,30 +9331,30 @@
       "modelBreakdowns": [
         {
           "cacheCreation1hTokens": 0,
-          "cacheCreationTokens": 636174,
-          "cacheReadTokens": 4961771,
-          "cost": 4.491952199999999,
-          "inputTokens": 402,
+          "cacheCreationTokens": 692275,
+          "cacheReadTokens": 2962076,
+          "cost": 4.602634199999999,
+          "inputTokens": 216,
           "modelName": "claude-opus-5-5",
-          "outputTokens": 15856
+          "outputTokens": 27399
         }
       ],
       "modelsUsed": [
         "claude-opus-5-5"
       ],
-      "outputTokens": 15856,
-      "period": "2026-12-10",
-      "totalCost": 4.491952199999999,
-      "totalTokens": 5614203
+      "outputTokens": 27399,
+      "period": "2026-12-11",
+      "totalCost": 4.602634199999999,
+      "totalTokens": 3681966
     }
   ],
   "totals": {
-    "cacheCreationTokens": 1789793461,
-    "cacheReadTokens": 19741355313,
-    "inputTokens": 444595901,
-    "outputTokens": 84907007,
-    "totalCost": 16852.91227714,
-    "totalTokens": 22063408581,
+    "cacheCreationTokens": 1812334882,
+    "cacheReadTokens": 19938126537,
+    "inputTokens": 447847339,
+    "outputTokens": 85734578,
+    "totalCost": 17007.12539004,
+    "totalTokens": 22286800235,
     "unpricedModels": [
       "big-pickle",
       "claude-sonnet-latest",
@@ -9290,11 +9366,11 @@
   "tools": [
     [
       "Claude Code",
-      12149.992541795
+      12278.341602295
     ],
     [
       "Codex",
-      4702.431544145
+      4728.295596544999
     ],
     [
       "Gemini",
